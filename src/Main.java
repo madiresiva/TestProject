@@ -9,7 +9,7 @@ public class Main {
             try {
                 n = Integer.parseInt(args[0]);
             } catch (NumberFormatException e) {
-                System.err.println("Inval id number, using default 10");
+                System.err.println("Invalid number, using default 10");
             }
         } else {
             System.out.print("Enter number of terms: ");
